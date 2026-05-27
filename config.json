@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "usercalidate",
+        "uuid": 14945308,
+        "checksum": "pof9jy"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
